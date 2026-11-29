@@ -4,7 +4,7 @@ AI에게 지도받으며(supervised) 공부하고, 공부를 마칠 때마다 �
 
 <!-- grow:start -->
 
-> 🍃 잎 **2**개 · 🌱 공부 중 **1**개 · 📅 최근 공부 2026-11-15
+> 🍃 잎 **2**개 · 🌱 공부 중 **2**개 · 📅 최근 공부 2026-11-29
 
 ## 🌳 지식나무
 
@@ -39,6 +39,7 @@ mindmap
 ## 🌱 공부 중
 
 - [HTTPS 적용 - 왜 쓰고 어떻게 켜는가](tree/CS/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC/%EB%B3%B4%EC%95%88/2026-11-15-HTTPS-%EC%A0%81%EC%9A%A9-%EC%99%9C-%EC%93%B0%EA%B3%A0-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%BC%9C%EB%8A%94%EA%B0%80/README.md) · CS / 네트워크 / 보안 · 2026-11-15 시작
+- [g++ 컴파일러 - 소스에서 실행파일까지](tree/CS/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%96%B8%EC%96%B4/C%2B%2B/2026-11-29-g%2B%2B-%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC-%EC%86%8C%EC%8A%A4%EC%97%90%EC%84%9C-%EC%8B%A4%ED%96%89%ED%8C%8C%EC%9D%BC%EA%B9%8C%EC%A7%80/README.md) · CS / 프로그래밍언어 / C++ · 2026-11-29 시작
 
 ## 🍃 최근 쌓인 잎
 
