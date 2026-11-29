@@ -1,4 +1,4 @@
-<!-- supervised: status=studying started=2026-11-29 -->
+<!-- supervised: status=done started=2026-11-29 done=2026-11-29 -->
 # g++ 컴파일러 - 소스에서 실행파일까지
 
 > 가지: CS / 프로그래밍언어 / C++
