@@ -89,17 +89,17 @@ solution.cpp:12:9: error: 'x' was not declared in this scope
 
 ## TODO 실습
 
-- [ ] `lab/hello.cpp`를 `-o` 없이 빌드하고, 다시 `-o hello`로 빌드해 차이를 본다
+- [x] `lab/hello.cpp`를 `-o` 없이 빌드하고, 다시 `-o hello`로 빌드해 차이를 본다
   - 확인: `cd lab && g++ hello.cpp && ./a.out` → `Hello, g++!` 출력, `ls`에 `a.out`이 보인다. `g++ hello.cpp -o hello && ./hello`도 같은 출력이 나온다
-- [ ] `lab/hello.cpp`로 4단계를 하나씩 직접 실행해 본다
+- [x] `lab/hello.cpp`로 4단계를 하나씩 직접 실행해 본다
   - 확인: `g++ -E hello.cpp -o hello.ii && wc -l hello.ii` → 수만 줄(`#include <iostream>`이 펼쳐짐). `g++ -S hello.cpp` → `hello.s`(어셈블리 텍스트) 생성. `g++ -c hello.cpp` → `hello.o` 생성, `file hello.o`가 `relocatable`이라고 표시. `g++ hello.o -o hello2 && ./hello2` → 정상 출력
-- [ ] `lab/warn.cpp`를 경고 옵션 없이, 그리고 `-Wall -Wextra`로 빌드해 비교한다
+- [x] `lab/warn.cpp`를 경고 옵션 없이, 그리고 `-Wall -Wextra`로 빌드해 비교한다
   - 확인: `g++ warn.cpp -o warn` → 아무 메시지 없음. `g++ -Wall -Wextra warn.cpp -o warn` → `unused parameter`, `unused variable` 경고 2개. `g++ -O2 -Wall -Wextra warn.cpp -o warn` → `'sum' is used uninitialized` 경고가 **하나 더** 나온다(이유를 생각해 보기). 경고를 보고 코드를 고쳐 경고가 0개가 되게 한다
-- [ ] `lab/multi/`의 두 파일을 따로 컴파일한 뒤 링크한다
+- [x] `lab/multi/`의 두 파일을 따로 컴파일한 뒤 링크한다
   - 확인: `g++ -c main.cpp && g++ -c add.cpp && g++ main.o add.o -o calc && ./calc` → `2 + 3 = 5`. `g++ main.cpp -o calc`처럼 `add.cpp`를 빼면 `undefined reference to 'add(int, int)'` 링크 오류가 난다
-- [ ] `-O0`과 `-O2`의 속도 차이를 `lab/speed.cpp`로 측정한다
+- [x] `-O0`과 `-O2`의 속도 차이를 `lab/speed.cpp`로 측정한다
   - 확인: `g++ -O0 speed.cpp -o s0 && time ./s0`, `g++ -O2 speed.cpp -o s2 && time ./s2` → 같은 결과가 출력되고 `-O2` 쪽 `real` 시간이 눈에 띄게 짧다
-- [ ] 백준 1004 `solution.cpp`를 `-std=c++17 -O2 -Wall -Wextra`로 빌드하고 예제 입력을 파일로 넣어 실행한다
+- [x] 백준 1004 `solution.cpp`를 `-std=c++17 -O2 -Wall -Wextra`로 빌드하고 예제 입력을 파일로 넣어 실행한다
   - 확인: `./solution < input.txt` → `3`과 `0`이 출력되고, 빌드 때 경고가 없다
 
 ## 질문과 답
